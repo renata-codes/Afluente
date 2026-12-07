@@ -1,0 +1,8 @@
+import { EmitterShapeBase, type IRandomPositionData } from "@tsparticles/plugin-emitters";
+import { type ICoordinates, type IDimension } from "@tsparticles/engine";
+export declare class EmittersSquareShape extends EmitterShapeBase {
+    constructor(position: ICoordinates, size: IDimension, fill: boolean, options: unknown);
+    draw(context: OffscreenCanvasRenderingContext2D): void;
+    init(): Promise<void>;
+    randomPosition(): IRandomPositionData;
+}
