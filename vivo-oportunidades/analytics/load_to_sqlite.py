@@ -39,5 +39,6 @@ conn.close()
 
 print("Banco SQLite criado com sucesso")
 print(
+    
     "Arquivo: analytics/data/customer_intelligence.db"
 )
